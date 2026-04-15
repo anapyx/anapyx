@@ -7,23 +7,7 @@
   Hello, I'm Ana!
 </h1>
 
-➔ 👩🏻‍🎓 Computer Science undergraduate student in a Bachelor's Degree at Federal University of Paraíba (UFPB), Brazil.
-
-➔ 👩🏻‍💻 Currently part of Bioinova team by FAPESQ and ARIA Lab as a Software Developer, and in the SisEnex team in LUMO Lab as a Software Development Manager.
-
-➔ 👩🏻‍💻 I am also a member of TAIL (Technology and Artificial Intelligence League)! I am currently doing projects on Natural Language Processing.
-
-➔ 👩🏻‍💻 Python is my main language, but I've also made projects in JS, Java, C and C++.
-
-➔ 🖥️ I use Pop-OS, Windows 11, and WSL with Ubuntu.
-
-
-<div align="center">
-  
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="50" height="50"/>&nbsp;
-  
-</div>
+➔ 👩🏻‍🎓 Computer Science undergraduate student in a Bachelor's Degree at Federal University of Paraíba (UFPB), Brazil. I am currently working as a Systems Analyst at Zoox and I have a lot of fun planning systems architectures.
 
 <h2>
   <img src="https://github.com/anapyx/anapyx/assets/95313202/538be346-fecb-428d-97a2-9a261139ff52" width="25px"/>
