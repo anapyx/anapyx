@@ -7,7 +7,7 @@
   Hello, I'm Ana!
 </h1>
 
-➔ 👩🏻‍🎓 Computer Science undergraduate student in a Bachelor's Degree at Federal University of Paraíba (UFPB), Brazil. I am currently working as a Systems Analyst at Zoox and I have a lot of fun planning systems architectures.
+➔ 👩🏻‍🎓 Computer Science undergraduate student in a Bachelor's Degree at Federal University of Paraíba (UFPB), Brazil. I am currently working as a Backend Developer at Zoox and I have a lot of fun planning systems architectures.
 
 <h2>
   <img src="https://github.com/anapyx/anapyx/assets/95313202/538be346-fecb-428d-97a2-9a261139ff52" width="25px"/>
